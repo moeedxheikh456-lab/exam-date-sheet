@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 30px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Table Styling */
+.exam-table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+/* Table borders */
+.exam-table th,
+.exam-table td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Header Row Styling */
+.exam-table th {
+    background-color: #222;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hover effect */
+.exam-table tr:hover td {
+    background-color: #f0f0f0;
+}
